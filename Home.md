@@ -1,4 +1,4 @@
-# Welcome to the meetup-emberjs-oauth2-server wiki!
+# Node example backend for authentication/authorization for a Ember client.
 
 ## Resoures
 * [Beer Locker: Building a RESTful API With Node - OAuth2 Server](http://scottksmith.com/blog/2014/07/02/beer-locker-building-a-restful-api-with-node-oauth2-server/)
